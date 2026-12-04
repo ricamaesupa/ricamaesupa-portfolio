@@ -5,15 +5,18 @@ p {
   text-align: justify;
   text-justify: inter-word;
 }
-.text-center p,
-p.text-center,
-p[class*="text-center"] {
-  text-align: center;
-}
 p[class*="uppercase"],
 p.font-bold,
 p.inline-flex {
   text-align: left;
+}
+/* Centred containers win over the rules above (same specificity, later wins):
+   a bold or uppercase <p> inside a centred block — e.g. the loading-screen
+   name — must stay centred, not be pulled left by p.font-bold. */
+.text-center p,
+p.text-center,
+p[class*="text-center"] {
+  text-align: center;
 }
 
 /* Fixed-nav clearance (2026-11-20): the top nav is fixed, so every page needs
