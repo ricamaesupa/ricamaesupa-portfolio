@@ -20,3 +20,9 @@ p.inline-flex {
    top space or first headings sit under it; and bottom space so the last
    content can scroll clear of the floating bottom dock. */
 body{padding-top:5rem;padding-bottom:7rem}
+
+/* Profile photo: stop the hover flip (2026-12-04). The hero avatar is a flip
+   card that rotates 180deg on hover to an alternate photo; pin it to its
+   front face and drop the pointer cursor, since it no longer flips. */
+.\[transform-style\:preserve-3d\]{transform:rotateY(0deg)!important}
+.\[perspective\:600px\]{cursor:default!important}
