@@ -29,3 +29,10 @@ body{padding-top:5rem;padding-bottom:7rem}
    front face and drop the pointer cursor, since it no longer flips. */
 .\[transform-style\:preserve-3d\]{transform:rotateY(0deg)!important}
 .\[perspective\:600px\]{cursor:default!important}
+
+/* LINE floating button (2026-12-04): its green background class bg-[#06C755]
+   was added to the layout JS after the build, so Tailwind never generated it
+   and the button rendered with no background. Pin the brand green and the
+   white bubble here instead — plain CSS, no build step needed. */
+a[aria-label="Chat with Rica on LINE"]{background-color:#06C755!important}
+a[aria-label="Chat with Rica on LINE"] svg path{fill:#fff!important}
