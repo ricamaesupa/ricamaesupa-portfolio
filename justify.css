@@ -42,3 +42,12 @@ a[aria-label="Chat with Rica on LINE"] svg path{fill:#fff!important}
    is never covered by a blank screen. */
 div[class*="z-[9999]"]{animation:rp-loader-kill .1s linear 2.2s forwards}
 @keyframes rp-loader-kill{to{opacity:0;visibility:hidden;pointer-events:none}}
+
+/* Hero profile photo (2026-12-17): the avatar component shows an "RS"
+   fallback until its image loads after hydration, which can leave the
+   initials showing instead of Rica's photo. Paint the photo as the
+   wrapper background and make the fallback transparent, so her picture
+   is visible immediately either way. */
+.profile-wrapper{width:9rem;height:9rem;margin-inline:auto;border-radius:9999px;background-image:url("/assets/rica-mae-avatar.jpg");background-size:cover;background-position:50% 30%}
+@media(min-width:640px){.profile-wrapper{width:11rem;height:11rem}}
+.profile-wrapper span{background-color:transparent!important;color:transparent!important}
