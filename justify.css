@@ -40,5 +40,5 @@ a[aria-label="Chat with Rica on LINE"] svg path{fill:#fff!important}
 /* Loading-screen safeguard (2026-12-17): the loader overlay should exit by
    ~4s; if its exit animation ever sticks, force it away so the page beneath
    is never covered by a blank screen. */
-div[class*="z-[9999]"]{animation:rp-loader-kill .1s linear 4s forwards}
+div[class*="z-[9999]"]{animation:rp-loader-kill .1s linear 2.2s forwards}
 @keyframes rp-loader-kill{to{opacity:0;visibility:hidden;pointer-events:none}}
